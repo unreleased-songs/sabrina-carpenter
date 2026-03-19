@@ -41,7 +41,7 @@ jobs:
       - name: Install dependencies
         run: cd website && pnpm i
       - name: Build
-        run: node website . build
+        run: node website songs build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
