@@ -1,0 +1,14 @@
+artist = "Sabrina Carpenter"
+image = "sabrina.jpg"
+title = "Sabrina Carpenter: Unreleased Songs"
+description = "<a href=\"https://github.com/unreleased-songs/sabrina-carpenter\">files and source code</a>"
+url = "https://cdn.leox.dev/sabrina/unreleased/"
+link = "https://docs.google.com/spreadsheets/d/1XDdYqcxbozqNE-2Dh8HlQt4KsUiFLdo2NrAzelweFKs"
+
+[albums]
+ewo-unreleased = "songs/Eyes Wide Open (Unreleased)"
+evolution-unreleased = "songs/EVOLution (Unreleased)"
+sa1 = "songs/Singular Act I (Unreleased)"
+sa2 = "songs/Singular Act II (Unreleased)"
+eics = "songs/emails i can't send (Unreleased)"
+sns = "songs/Short n' Sweet (Unreleased)"
