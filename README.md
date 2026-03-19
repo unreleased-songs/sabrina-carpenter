@@ -1,0 +1,324 @@
+# Unreleased Sabrina Carpenter Song Collection
+
+## Checklist
+
+*: only a snippet has been found yet  
+**: only low quality
+
+- Eyes Wide Open (Unreleased)
+  - [x] Back to Simple
+  - [x] Daydream for Two
+  - [ ] Delirious
+  - [ ] Eyes Wide Open (v1-v5)
+  - [ ] Higher
+  - [ ] I'd Be Stupid Not to Try
+  - [ ] Just Another Moment Away (v1)
+  - [ ] Just Another Moment Away
+  - [ ] Let Me Go
+  - [ ] Lights
+  - [ ] Lost & Found
+  - [ ] Love Start
+  - [ ] Not About A Boy
+  - [ ] Number One
+  - [ ] Old Apartment
+  - [ ] Real World (v1) *
+  - [ ] Smile For The Camera
+  - [ ] Song to Save Your Life
+  - [ ] Shine
+  - [ ] Too Pretty For This
+- EVOLution (Unreleased)
+  - [ ] Better Man
+  - [ ] Bigger Picture
+  - [x] Cruise
+  - [ ] Details
+  - [x] Do
+  - [ ] Edge of my Heart
+  - [ ] Here Come The Wolves (v1-v4)
+  - [x] Here Come The Wolves (v5)
+  - [ ] Here Come The Wolves (v6)
+  - [x] Here Come The Wolves
+  - [x] Hot July (v1)
+  - [x] Hot July (v2)
+  - [x] It Gets Better (v1)
+  - [ ] It Gets Better (v2)
+  - [ ] It's My Turn (v1)
+  - [x] It's My Turn (v2)
+  - [x] It's My Turn (v3)
+  - [ ] Kiss The Ring
+  - [ ] Let You Down
+  - [x] Love Me Later
+  - [ ] Mad Love *
+  - [ ] Nobody To Blame
+  - [ ] Run and Hide (v1)
+  - [x] Run and Hide (v2)
+  - [ ] Talk To Me
+  - [ ] Truth
+  - [ ] Years
+- Singular Act I
+  - [x] Alone Time (v1)
+  - [x] Alone Time (v2)
+  - [x] Alone Time **
+  - [x] Alone Together
+  - [x] Be Somebody (feat. Steve Aoki & Nicky Romero)
+  - [ ] Big Night In *
+  - [ ] Catch 22
+  - [ ] C'est La Vie
+  - [x] Damn
+  - [ ] Diamonds Are Forever (v1)
+  - [x] Do You Like My Mind
+  - [ ] Exit Signs
+  - [ ] Four Letter Word
+  - [x] Good Problem to Have
+  - [ ] Grow
+  - [ ] Growing Up
+  - [ ] Hold Tight (v1-v2)
+  - [x] I'm Fine
+  - [x] Imperfectly
+  - [ ] Killing Me
+  - [x] Lady Monroe
+  - [ ] Let You Down
+  - [ ] Less
+  - [x] Like It
+  - [ ] Linger *
+  - [x] Lose It
+  - [ ] Lustful
+  - [x] Maybes
+  - [x] My Eyes On You (v1 salsa mumble demo)
+  - [ ] My Eyes On You (v2 salsa) *
+  - [x] My Eyes On You (v3 funk)
+  - [x] My Eyes On You (v4 r&b)
+  - [x] My Kind Of Normal
+  - [ ] Next Time
+  - [x] Night Off
+  - [x] Old Me
+  - [ ] Out Loud (v1)
+  - [x] Out Loud (v2)
+  - [x] prfct (demo)
+  - [ ] Role Model
+  - [ ] Single (v1-v2)
+  - [ ] Someone Else's Something
+  - [ ] Soon
+  - [x] Stable
+  - [x] Staring
+  - [x] Stay
+  - [x] Still Waters Run Deep
+  - [x] Stop
+  - [x] Strangers
+  - [ ] Thursday
+  - [ ] Timeless
+  - [x] Unfeeling
+  - [ ] We Don't Have To Talk About It
+  - [ ] Why (v1)
+- Singular Act II
+  - [ ] After You
+  - [x] Bad For Me
+  - [ ] Brown Eyes Blue
+  - [ ] Clap
+  - [ ] Fun With You
+  - [x] Get Used To
+  - [x] Holla
+  - [ ] I Can't Stop Me (v1) *
+  - [ ] I Can't Stop Me (v2 mumble demo)
+  - [ ] Invest In Me
+  - [ ] Less
+  - [x] Lingerie (v1 hook only)
+  - [x] Lingerie (v2)
+  - [x] Lingerie
+  - [x] Love You To Pieces
+  - [x] Need U
+  - [ ] Never Gonna Love Again *
+  - [x] New Places
+  - [x] Not Dead Yet
+  - [ ] Stand Out
+  - [x] Talking Just To Talk
+  - [ ] Unemotional *
+  - [x] Way I Am
+  - [x] Xperience
+- emails i can't send
+  - [x] 23
+  - [ ] All The Possibilities
+  - [ ] Already Over (v1)
+  - [x] Already Over (v2)
+  - [ ] April Fool (v1) * **
+  - [ ] April Fool (v2)
+  - [ ] Bad At Breaking Up (v1)
+  - [x] Bad At Breaking Up (v2) (aka v1.1)
+  - [x] Bad At Breaking Up
+  - [ ] Bad for Business (v1)
+  - [ ] Bad for Business (v2)
+  - [x] Bad for Business (v3)
+  - [x] Bad for Business (v4)
+  - [ ] Bad for Business (v5)
+  - [x] Bad for Business (v6)
+  - [ ] Bad for Business (v7)
+  - [x] Bad for Business (v8)
+  - [x] Bad Person
+  - [x] Back Again (v1 feat. R3HAB & Cheat Codes) (aka v?)
+  - [x] Back Again (v2 feat. R3HAB & Cheat Codes) (aka v?)
+  - [x] Back Again (feat. R3HAB & Cheat Codes)
+  - [x] because i liked a boy (v4) (aka v1.3)
+  - [ ] bet u wanna (v1)
+  - [x] bet u wanna (v2)
+  - [ ] bet u wanna (v3)
+  - [x] bet u wanna (v4) (aka v3.1)
+  - [ ] Before I Had Love (v1) * **
+  - [x] Before I Had Love
+  - [x] Blueprint (v1) (aka v1.1)
+  - [ ] Blueprint (v2-v3) (aka v1.2-v1.3)
+  - [x] Blueprint (v4) (aka v1.4)
+  - [ ] Blueprint
+  - [x] Breakup Vacation (v1)
+  - [x] Breakup Vacation
+  - [ ] Broke My Phone (v0.1-v0.9)
+  - [x] Broke My Phone
+  - [ ] Cold Case *
+  - [x] Count Me In
+  - [ ] decode (v1) * **
+  - [x] decode (v2)
+  - [ ] decode (v3 dance remix) * **
+  - [ ] Die Alone (v1-v3)
+  - [x] Die Alone
+  - [x] Dream Girl
+  - [x] emails i can't send (v1) **
+  - [x] emails i can't send (v2)
+  - [x] Enjoy The Summer (v1)
+  - [x] Enjoy The Summer
+  - [ ] Experimental (v1-v2)
+  - [x] Experimental
+  - [x] Fast As I Can
+  - [x] Fast Times (v1)
+  - [ ] Feather (v1)
+  - [ ] Feather (v2)
+  - [ ] Feather / Nonsense (MTV VMAs performance ver.)
+  - [x] Fever Dream (v1)
+  - [x] Fever Dream
+  - [x] Fire (feat. Pink Sweat$) **
+  - [x] Funny (feat. Joshua Basset)
+  - [x] Garden (v1)
+  - [ ] Garden (v2)
+  - [x] Garden
+  - [ ] Get In Your Way (v1)
+  - [x] Get In Your Way (v2)
+  - [x] Get In Your Way (v3)
+  - [x] Giving Up
+  - [x] Group Therapy
+  - [x] how many things (v1)
+  - [x] how many things (v2)
+  - [x] I Hate You
+  - [ ] Innocent *
+  - [ ] Internet
+  - [x] I'm Fine
+  - [x] Just How I Imageined You
+  - [x] Just in Case
+  - [x] Just Karaoke
+  - [x] Last One You Love
+  - [x] Lonesome (v1)
+  - [x] Love You Anyway
+  - [ ] Lows and Highs
+  - [x] Mac On Vinyl
+  - [x] My Terms
+  - [ ] Nonsense (v1)
+  - [ ] Nonsense (v2)
+  - [ ] Nonsense (v3)
+  - [x] Nonsense (v4)
+  - [x] Off Script
+  - [ ] opposite (v1)
+  - [x] Permission (v1)
+  - [x] Permission
+  - [ ] Pretty Shit * **
+  - [x] Psychology
+  - [x] Public
+  - [x] Read your Mind (v1)
+  - [ ] Read your Mind (v2)
+  - [x] Read your Mind (v3)
+  - [ ] Red Flags (v1-v2.3)
+  - [x] Red Flags
+  - [x] Sir
+  - [x] Skin (v5) (aka v4.1)
+  - [ ] skinny dipping (v1)
+  - [x] skinny dipping (v2) **
+  - [x] Songs About You
+  - [ ] Space and Dust (v1) * **
+  - [ ] Space and Dust
+  - [x] Stay Away From Me
+  - [ ] Strawberry Moon (v1)
+  - [x] Strawberry Moon
+  - [ ] Symptoms (v1-v2) (aka v1-v1.1)
+  - [ ] Take Myself Home (v1)
+  - [x] Take Myself Home
+  - [ ] Tears (not the one from MBF)
+  - [ ] Tell Me What's On Your Mind *
+  - [x] The One
+  - [x] The Real Thing
+  - [x] Third Parties (v1)
+  - [ ] Third Parties (v2) (aka v1.1)
+  - [x] Third Parties (v3) (aka v1.2)
+  - [ ] Third Parties (v4) (aka v2)
+  - [x] Third Parties
+  - [x] Tornado Warnings (v1)
+  - [x] Upstairs (v1)
+  - [ ] Upstairs (v2)
+  - [x] Upstairs (v3)
+  - [ ] Upstairs (v4)
+  - [x] Upstairs
+  - [ ] Vogue (v1)
+  - [x] Vogue (v2)
+  - [x] Vogue
+  - [x] Waiting Room
+  - [x] Wasn't Love
+  - [x] We Both Know (feat. Joshua Bassett)
+  - [x] What You Want (v1)
+  - [x] What You Want
+  - [ ] Wife (v1-v2)
+  - [x] Wife
+  - [x] You Make It Easy
+  - [x] Your Existance
+  - [x] Your Side
+- Short n' Sweet
+  - [ ] 15 Minutes (v1)
+  - [ ] Bed Chem (v1-v4)
+  - [ ] Chemistry
+  - [ ] Coincidence (v1)
+  - [ ] Coping Mechanism *
+  - [ ] Don't Smile (v1-v6)
+  - [ ] Espresso (v1)
+  - [ ] Espresso / Please Please Please (Grammy's performance ver.)
+  - [ ] Good Graces (v1-v2)
+  - [ ] Good Graces (v3) (aka v2.1) *
+  - [ ] Good Graces (v4-v13) (aka v3-v12)
+  - [ ] In Cars With Boys *
+  - [ ] I Mean It
+  - [ ] Juno (v1-v9)
+  - [ ] Never Know
+  - [ ] Please Please Please / Taste / Espresso (MTV VMAs performance ver.)
+  - [ ] Prime *
+  - [ ] Promise
+  - [ ] Sharpest Tool (v1)
+  - [x] Soulmate
+  - [ ] Taste (v1-v6)
+  - [ ] Time
+  - [ ] Typical *
+  - [x] Why So Sexy?
+  - [ ] ??? *
+  - [ ] ??? 2 * **
+- Man's Best Friend
+  - [ ] House Tour (v1)
+  - [ ] Places We Can Never Go
+  - [ ] That's Okay
+  - [ ] When Did You Get Hot (v1-v?)
+- Unknown Era
+  - [ ] Camera Roll
+  - [ ] Christmas Isn't Christmas Without You
+  - [ ] Clearer
+  - [ ] Climb
+  - [ ] Diamonds Shine Forever
+  - [ ] Forever
+  - [ ] Happy Sad
+  - [ ] Lelilu Maya Lullaby
+  - [ ] Perfect
+  - [ ] Strange
+  - [ ] Sweet
+  - [ ] Wildflower
+  - [ ] You
+
+Special thanks to [Milk](https://leaked.cx/members/milk12.270505/) for creating the [Sabrina Carpenter Tracker](https://docs.google.com/spreadsheets/d/1XDdYqcxbozqNE-2Dh8HlQt4KsUiFLdo2NrAzelweFKs/edit) which serves as the main source for this collection.
